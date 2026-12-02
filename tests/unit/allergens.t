@@ -485,6 +485,15 @@ my @tests = (
 			ingredients_text_nb =>
 				"sukker, salt. Kan inneholde spor av skalldyr, bløtdyr, lupin, sulfitter, pekannøtter."
 		}
+	],
+	# Swedish allergen names in a traces sentence
+	[
+		'sv-traces',
+		{
+			lc => "sv",
+			lang => "sv",
+			ingredients_text_sv => "socker, salt. Kan innehålla spår av selleri, sötmandel, kamutvete, pistaschnöt."
+		}
 	]
 );
 
