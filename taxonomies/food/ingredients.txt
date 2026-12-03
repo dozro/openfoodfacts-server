@@ -507,7 +507,7 @@ wikipedia:en: https://en.wikipedia.org/wiki/Oleoresin#Oleoresin_capsicum
  
 < en: carotenoids
 en: E160e, Beta-apo-8′-carotenal (c30), Apocarotenal, Beta-apo-8'-carotenal, C.I. Food orange 6, E number 160E, Trans-beta-apo-8'-carotenal, C30H40O, apo carotenal, apocarotenal color
-de: beta-Apo-8'-Carotinal, E160e, Beta-apo-8′-Carotinal (C30), Beta-apo-8′-carotinal (C30), 8′-Apo-β-caroten-8′-al, E 160e, Apocarotinal, Beta-Apocarotinal, 8'-Apo-β-caroten-8'-al, Beta-apo-8'-Carotinal (C30)
+de: beta-Apo-8'-Carotinal, E160e, Beta-apo-8′-Carotinal (C30), Beta-apo-8′-carotinal (C30), 8′-Apo-β-caroten-8′-al, E 160e, Apocarotinal, Beta-Apocarotinal, 8'-Apo-β-caroten-8'-al
 wikidata:en: Q274972
 wikipedia:en: https://en.wikipedia.org/wiki/Apocarotenal
 wikipedia:de: https://de.wikipedia.org/wiki/8%E2%80%B2-Apo-%CE%B2-carotin-8%E2%80%B2-al
